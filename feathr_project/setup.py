@@ -70,7 +70,7 @@ setup(
         "pyapacheatlas<=0.14.0",
         "pyhocon<=0.3.59",
         "pandavro<=1.7.1",
-        "pyyaml<=6.0",
+        "pyyaml",
         "Jinja2<=3.1.2",
         "pyarrow<=9.0.0",
         "pyspark>=3.1.2",  # TODO upgrade the version once pyspark publishes new release to resolve `AttributeError: module 'numpy' has no attribute 'bool'`
